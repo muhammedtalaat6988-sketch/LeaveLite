@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-18T07:49:07.714Z",
+  "state": {
+    "employees": [
+      {
+        "id": "8922a483-7d04-4361-8a58-1075eae60c06",
+        "name": "احمد اختبار",
+        "dept": "الزراعه",
+        "job": "عامل تجريبي",
+        "start": "2026-12-18",
+        "entitlement": 73,
+        "balance": 5,
+        "updatedAt": 1797579656315,
+        "deleted": false
+      }
+    ],
+    "leaves": [
+      {
+        "id": "f23abc04-8ab7-4900-9702-68512702165b",
+        "employeeId": "8922a483-7d04-4361-8a58-1075eae60c06",
+        "type": "سنوية",
+        "from": "2026-12-18",
+        "to": "2026-12-20",
+        "days": 3,
+        "status": "approved",
+        "notes": "",
+        "updatedAt": 1797580025130,
+        "deleted": true
+      }
+    ],
+    "updatedAt": 1797580025130
+  }
+}
